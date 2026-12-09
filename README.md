@@ -139,36 +139,14 @@ Role-based portal: <b>Client → BDG → HOD → Scientist</b> workflow for tech
 <!-- REPOS:START -->
 | | Repository | What it is | ⭐ | Updated |
 |---|---|---|:-:|---|
-| 🐍 | [**Global server monitoring Status**](https://github.com/amitkcodes/Global_server_monitoring_Status) | — | 1 | Dec 2026 |
-| 🐍 | [**ntd display portal**](https://github.com/amitkcodes/ntd-display-portal) | Sync, health-check and alerts for Network Time Displays | 0 | Dec 2026 |
+| 📁 | [**Certification Completion**](https://github.com/amitkcodes/Certification_Completion) | My course and certification completion records | 1 | Dec 2026 |
+| 🐍 | [**Network Time Display Synchronization Alert System**](https://github.com/amitkcodes/Network_Time_Display_Synchronization-Alert-System) | Python tool that keeps network time displays synced to NTP and sends e-mail / SMS alerts | 1 | Dec 2026 |
+| 🐍 | [**Firewall Logs data filter Visualization**](https://github.com/amitkcodes/Firewall_Logs_data_filter-Visualization) | Python scripts to filter firewall logs and visualise traffic patterns | 1 | Dec 2026 |
+| 🐍 | [**NTP Server Monitoring Grafana WAN**](https://github.com/amitkcodes/NTP_Server_Monitoring_Grafana-WAN-) | Python + PostgreSQL + Grafana monitoring of Indian & global NTP servers over WAN, with e-mail alerts | 1 | Dec 2026 |
+| 🌐 | [**Global server monitoring Status**](https://github.com/amitkcodes/Global_server_monitoring_Status) | Live Flask dashboard of national & global NTP servers (offset, delay, status) | 1 | Dec 2026 |
 | 🐍 | [**vidyavoice**](https://github.com/amitkcodes/vidyavoice) | Offline voice-learning portal for rural schools on Raspberry Pi | 0 | Dec 2026 |
-| 📁 | [**amitkcodes demo profile**](https://github.com/amitkcodes/amitkcodes-demo-profile) | — | 1 | Sep 2026 |
-| 🐍 | [**BDG Portal Application**](https://github.com/amitkcodes/BDG_Portal_Application) | — | 0 | Sep 2026 |
-| 🐍 | [**Firewall Logs data filter Visualization**](https://github.com/amitkcodes/Firewall_Logs_data_filter-Visualization) | — | 1 | Oct 2025 |
-| 🐍 | [**Reference codes**](https://github.com/amitkcodes/Reference-codes) | — | 1 | Sep 2025 |
-| 🐍 | [**NTP Server Monitoring Grafana WAN**](https://github.com/amitkcodes/NTP_Server_Monitoring_Grafana-WAN-) | — | 1 | Sep 2025 |
-| 📁 | [**skills introduction to github**](https://github.com/amitkcodes/skills-introduction-to-github) | Exercise: Introduction to GitHub | 1 | Sep 2025 |
-| 🟨 | [**skills getting started with github copilot**](https://github.com/amitkcodes/skills-getting-started-with-github-copilot) | Exercise: Get started using GitHub Copilot | 1 | Sep 2025 |
-| 📁 | [**Oracle race to certification**](https://github.com/amitkcodes/Oracle-race-to-certification) | — | 1 | Sep 2025 |
-| 🐍 | [**Network Time Display Synchronization Alert System**](https://github.com/amitkcodes/Network_Time_Display_Synchronization-Alert-System) | — | 1 | Sep 2025 |
-| 📁 | [**Certification Completion**](https://github.com/amitkcodes/Certification_Completion) | — | 1 | Sep 2025 |
-| 📁 | [**Cybersecurity soc learning**](https://github.com/amitkcodes/Cybersecurity_soc-learning) | — | 1 | Sep 2025 |
-| 🌐 | [**ntp monitoring backend**](https://github.com/amitkcodes/ntp-monitoring-backend) | — | 1 | Jun 2025 |
-| 🌐 | [**ntp servers status**](https://github.com/amitkcodes/ntp-servers-status) | — | 1 | Jun 2025 |
-| 📁 | [**timesync tracker frontend**](https://github.com/amitkcodes/timesync-tracker-frontend) | — | 1 | May 2025 |
-| 📁 | [**NTPServers**](https://github.com/amitkcodes/NTPServers) | — | 1 | May 2025 |
-| 🐍 | [**SMS Alart API**](https://github.com/amitkcodes/SMS_Alart_API) | — | 1 | Apr 2025 |
-| 🐍 | [**ntp code**](https://github.com/amitkcodes/ntp-code) | — | 1 | Apr 2025 |
-| 📁 | [**flask alerts**](https://github.com/amitkcodes/flask-alerts) | — | 1 | Apr 2025 |
-| 🐍 | [**NPLWork**](https://github.com/amitkcodes/NPLWork) | — | 1 | Apr 2025 |
-| ☕ | [**projects assignment**](https://github.com/amitkcodes/projects-assignment) | — | 1 | Sep 2020 |
-| 🌐 | [**Web based activity**](https://github.com/amitkcodes/Web-based-activity) | — | 1 | Aug 2020 |
-| 🐍 | [**Work with Python**](https://github.com/amitkcodes/Work_with_Python) | — | 1 | Aug 2020 |
-| 📁 | [**promming in C**](https://github.com/amitkcodes/promming-in-C) | — | 1 | Aug 2020 |
-| ☕ | [**basic programs in java**](https://github.com/amitkcodes/basic-programs-in-java) | some basic programming code using java language | 1 | Aug 2020 |
-| ☕ | [**summer tranning project**](https://github.com/amitkcodes/summer-tranning-project) | tranning project based on the waste management system in our city | 1 | Feb 2020 |
 
-<sub>🔄 Auto-updated 09 Dec 2026 · 28 repositories</sub>
+<sub>🔄 Auto-updated 09 Dec 2026 · 6 repositories</sub>
 <!-- REPOS:END -->
 
 ---
