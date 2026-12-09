@@ -20,20 +20,29 @@
 
 ### 👨‍💻 About me
 
+<table><tr>
+<td width="58%" valign="top">
+
 ```yaml
 name:      Amit Kaushik
 role:      Python Developer & DevOps Engineer
-work:      CSIR – National Physical Laboratory, New Delhi   # India's national metrology institute & keeper of IST
+work:      CSIR – National Physical Laboratory, New Delhi
+location:  Delhi, India 🇮🇳
 builds:    [web portals, time-server monitoring, network automation, offline EdTech]
-loves:     owning a project end-to-end — from the first conversation to the EXE / cloud deploy
 open_to:   collaborations · freelance portals · DevOps roles
 ```
 
-- ⏱️ I monitor **NTP time servers** and keep campus **network time displays** synchronised to Indian Standard Time
-- 🏛️ I built the **CSIR-NPL Business Development Group portal** used by industry clients, HODs and scientists
-- 🎙️ I built **VidyaVoice** — a Raspberry Pi that serves a Hindi/English voice-learning portal to phones, fully offline
-- 📦 I ship tools as **one-click Windows EXEs**, **Raspberry Pi setups** and **cloud deployments**
-- 🌱 Currently going deeper into **Kubernetes, Terraform and observability**
+- ⏱️ I build tools that **monitor NTP time servers** and keep campus **network time displays** in sync
+- 🏛️ I built the **CSIR-NPL Business Development Group portal** for industry clients, HODs and scientists
+- 🎙️ **VidyaVoice** — a Raspberry Pi that serves a voice-learning portal to phones, fully offline
+- 🌱 Currently learning **Kubernetes, AWS, Prometheus, Grafana, Terraform**
+- 💬 Ask me about **Python, Flask, Django, Docker, Git, NTP, monitoring**
+
+</td>
+<td width="42%" valign="middle" align="center">
+<img src="https://gifdb.com/images/high/animated-man-computer-coding-nae6mec378lsg1i3.gif" width="100%" alt="Working on computer"/>
+</td>
+</tr></table>
 
 ---
 
@@ -78,13 +87,15 @@ Role-based portal: <b>Client → BDG → HOD → Scientist</b> workflow for tech
 ### 🛠️ Tech stack
 
 <p align="center"><b>Languages & frameworks</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,django,flask,html,css,js,bootstrap,bash&perline=8" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=py,django,flask,html,css,js,bootstrap,bash&perline=8" alt="Languages"/>
 </p>
 <p align="center"><b>Databases</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite&perline=8" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,elasticsearch&perline=8" alt="Databases"/>
 </p>
 <p align="center"><b>DevOps & cloud</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,jenkins,githubactions,terraform,aws,nginx&perline=8" alt="DevOps"/>
+  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,jenkins,githubactions,terraform,ansible,nginx&perline=8</p>
+<p align="center"><b>Cloud</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp&perline=8" alt="Cloud"/>" alt="DevOps"/>
 </p>
 <p align="center"><b>Monitoring, hardware & tools</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,raspberrypi,git,github,vscode,windows,ubuntu&perline=8" alt="Tools"/>
@@ -92,12 +103,21 @@ Role-based portal: <b>Client → BDG → HOD → Scientist</b> workflow for tech
 
 ---
 
+### 🎯 Goals
+
+- 🏅 **Certified Kubernetes Administrator (CKA) by 2026** &nbsp; <img src="https://img.shields.io/badge/progress-50%25-4c1?style=flat-square" alt="50%"/> &nbsp; <sub>started Sep 2025 · learning from <a href="https://kubernetes.io/docs/">kubernetes.io</a></sub>
+- 🤝 Collaborate on **DevOps, automation and open-source** projects
+- 🚀 Go deeper into **advanced CI/CD and cloud orchestration**
+
+---
+
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amitkcodes&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=amitkcodes&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=amitkcodes&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
 </p>
+
+
 
 <p align="center">
   <picture>
@@ -105,6 +125,12 @@ Role-based portal: <b>Client → BDG → HOD → Scientist</b> workflow for tech
     <img src="https://raw.githubusercontent.com/amitkcodes/amitkcodes/output/github-snake.svg" alt="Contribution snake"/>
   </picture>
 </p>
+
+---
+
+### 🌟 More about me
+
+🧰 Exploring open-source DevOps tools &nbsp;·&nbsp; 🤖 Using AI tools to automate more &nbsp;·&nbsp; ☁️ Reading cloud-architecture blogs &nbsp;·&nbsp; 🧪 Trying new programming languages &nbsp;·&nbsp; ♟️ Strategy games
 
 ---
 
